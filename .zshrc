@@ -65,3 +65,9 @@ alias glog='git log --oneline --decorate --graph'
 # ===== Zsh 補完 =====
 autoload -Uz compinit
 compinit
+
+# ===== コマンド履歴 =====
+HISTFILE="$HOME/.zsh_history"
+HISTSIZE=10000
+SAVEHIST=10000
+setopt appendhistory
