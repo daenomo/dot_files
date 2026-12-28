@@ -7,10 +7,12 @@ npm.package_manager = "bun"
 pipx.uvx = true
 
 [tools]
+bun = "latest"
 copilot-cli = "latest"
 gh = "latest"
 ghc = "latest"
 java = "corretto"
+jq = "latest"
 node = "lts"
 pnpm = "latest"
 rust = "latest"
