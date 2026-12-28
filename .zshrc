@@ -22,16 +22,12 @@ elif command -v mise >/dev/null 2>&1; then
   eval "$(mise activate zsh)"
 fi
 
-# ===== fzf =====
-for fzf_bindings in \
-  /usr/share/doc/fzf/examples/key-bindings.zsh \
-  /usr/share/fzf/key-bindings.zsh
-do
-  if [[ -r "$fzf_bindings" ]]; then
-    source "$fzf_bindings"
-    break
-  fi
-done
+# === fzf/zoxide ===
+eval "$(fzf --zsh)"
+eval "$(zoxide init zsh)"
+export FZF_DEFAULT_COMMAND='fd --type f --strip-cwd-prefix --hidden --follow --exclude .git'
+export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
+export FZF_CTRL_T_OPTS="--preview 'bat --color=always --style=numbers --line-range=:500 {}'"
 
 # ===== Starship =====
 if command -v starship >/dev/null 2>&1; then
@@ -61,6 +57,12 @@ alias gl='git pull'
 alias gp='git push'
 alias gst='git status'
 alias glog='git log --oneline --decorate --graph'
+
+# === その他エイリアス ===
+alias ls='eza --icons'
+alias ll='eza -la --icons --git'
+alias cat='bat'
+alias lg='lazygit'
 
 # ===== Zsh 補完 =====
 autoload -Uz compinit

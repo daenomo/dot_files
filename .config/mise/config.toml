@@ -18,3 +18,18 @@ pnpm = "latest"
 rust = "latest"
 starship = "latest"
 uv = "latest"
+# --- 検索・ナビゲーション（必須級） ---
+fzf = "latest"       # あいまい検索（Ctrl+R の履歴検索やファイル選択）
+ripgrep = "latest"   # 高速 grep (コマンド: rg)
+fd = "latest"        # 高速 find (コマンド: fd)
+zoxide = "latest"    # 賢い cd (コマンド: z)
+
+# --- ファイル閲覧・データ処理 ---
+bat = "latest"       # シンタックスハイライト付き cat
+eza = "latest"       # モダンな ls（アイコン・Gitステータス表示）
+yq = "latest"        # YAML / TOML 整形・抽出
+
+# --- Git・システム監視 ---
+delta = "latest"     # git diff をリッチに見やすく表示
+lazygit = "latest"   # ターミナル上で動く高機能 Git UI
+bottom = "latest"    # モダンな top / htop (コマンド: btm)
