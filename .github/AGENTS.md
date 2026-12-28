@@ -38,6 +38,7 @@
 |---------|------|
 | `.tmux.conf` | tmux 設定（Vim キーバインディング、マウスサポート対応） |
 | `.zshrc` | Zsh シェル設定（Oh My Zsh、NVM、pnpm、GHCup、FCITX5 統合） |
+| `.config/mise/config.toml` | mise のツール・設定管理 |
 | `README.md` | ユーザー向けのインストール方法と機能説明 |
 | `AGENTS.md` | 本ファイル。Copilot CLI の使用方法に関するドキュメント |
 

@@ -1,0 +1,18 @@
+[settings]
+minimum_release_age = "24h"
+minimum_release_age_excludes = ["node", "jq", "ghc", "copilot-cli"]
+experimental = true
+disable_backends = ["asdf", "vfox"]
+npm.package_manager = "bun"
+pipx.uvx = true
+
+[tools]
+copilot-cli = "latest"
+gh = "latest"
+ghc = "latest"
+java = "corretto"
+node = "lts"
+pnpm = "latest"
+rust = "latest"
+starship = "latest"
+uv = "latest"

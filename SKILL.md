@@ -39,11 +39,16 @@
 #### 外部ツール連携
 - 外部ツール（NVM、pnpm、GHCup、FCITX5など）の初期化は専用セクションで管理
 
+### mise 設定 (.config/mise/config.toml)
+
+- リポジトリ内では `.config/mise/config.toml` に配置し、`~/.config/mise/config.toml` へシンボリックリンクして管理
+- mise の設定は用途ごとに `[settings]` と `[tools]` などのセクションに整理
+
 ## 新しい設定ファイルの追加
 
 新しいドットファイルを追加する場合の手順：
 
-1. リポジトリルートにドット接頭辞付きの設定ファイルを作成（例：`.bashrc`, `.config/...`）
+1. リポジトリルートにドット接頭辞付きの設定ファイル、または元の配置を保ったサブディレクトリ内に作成（例：`.bashrc`, `.config/mise/config.toml`）
 2. 基本規約に従ってコメントを記述
 3. 関連する設定をセクションごとにグループ化
 4. README.md と copilot-instructions.md を更新

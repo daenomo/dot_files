@@ -49,18 +49,25 @@ Starship プロンプトの設定ファイルです。
 - Solarized Dark カラーを使用
 - 成功時は緑、失敗時は赤のプロンプト記号を表示
 
+### `.config/mise/config.toml`
+mise の設定ファイルです。ツールのバージョン管理、リリース後の待機期間、npm/pipx の設定を管理します。
+
 ## インストール方法
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/daenomo/dot_files.git ~/.dot_files
+git clone https://github.com/daenomo/dot_files.git ~/dot_files
 
 # tmux 設定をホームディレクトリにシンボリックリンク
-ln -s ~/.dot_files/.tmux.conf ~/.tmux.conf
+ln -s ~/dot_files/.tmux.conf ~/.tmux.conf
 
 # Starship 設定をホームディレクトリの設定場所にシンボリックリンク
 mkdir -p ~/.config
-ln -s ~/.dot_files/starship.toml ~/.config/starship.toml
+ln -s ~/dot_files/starship.toml ~/.config/starship.toml
+
+# mise 設定をホームディレクトリの設定場所にシンボリックリンク
+mkdir -p ~/.config/mise
+ln -s ~/dot_files/.config/mise/config.toml ~/.config/mise/config.toml
 
 # tmux を起動（既存の tmux セッションを使用している場合は設定をリロード）
 tmux
