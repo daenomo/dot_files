@@ -27,14 +27,15 @@ tmux（ターミナルマルチプレクサ）の設定ファイル。
 - コピーモード: `v` で選択開始、`y` でコピー
 
 ### `.zshrc`
-Zsh シェルの設定ファイル。mise、fzf、Starship、FCITX5 を統合します。
+Zsh シェルの設定ファイル。mise、fzf、zoxide、Starship、FCITX5 を統合します。
 
 **含まれる設定:**
-- **mise**: 開発ツールとランタイムの管理
-- **fzf**: シェル履歴検索やファイル検索のキーバインディング
+- **mise**: 開発ツールとランタイムの管理・有効化
+- **fzf**: シェル履歴検索やファイル検索。`fd` による検索と `bat` のプレビューに対応
+- **zoxide**: ディレクトリ移動の履歴管理
 - **Starship**: 高速なカスタムプロンプト
 - **FCITX5**: 日本語入力サポート（GTK・Qt アプリ対応）
-- **基本エイリアス**: `ll`、`la`、親ディレクトリへの移動など
+- **便利なコマンド・Git エイリアス**: `eza`、`bat`、`lazygit`、Git 操作、親ディレクトリへの移動など
 
 **主な特徴:**
 - セクション化された設定で保守性を向上
@@ -50,7 +51,13 @@ Starship プロンプトの設定ファイルです。
 - 成功時は緑、失敗時は赤のプロンプト記号を表示
 
 ### `.config/mise/config.toml`
-mise の設定ファイルです。ツールのバージョン管理、リリース後の待機期間、npm/pipx の設定を管理します。
+mise の設定ファイルです。実験的機能を有効にし、リリースから 24 時間の待機期間（Node.js、jq、GHC、Copilot CLI を除く）、asdf/vfox バックエンドの無効化、npm の Bun 利用、uvx の設定を管理します。
+
+**管理対象ツール:**
+- **言語・ランタイム**: Go、GHC、Java (Corretto)、Node.js (LTS)、Rust
+- **開発・パッケージ管理**: Bun、GitHub CLI、Copilot CLI、pnpm、uv
+- **検索・ナビゲーション**: fzf、ripgrep、fd、zoxide
+- **ファイル・Git・システム操作**: bat、eza、yq、delta、lazygit、bottom、jq、Starship
 
 ## インストール方法
 
