@@ -2,20 +2,17 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+This repository contains personal dotfiles and does not publish versioned
+releases. Security fixes, when applicable, are made on the `main` branch.
+Older commits and forks are not maintained.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Please report vulnerabilities privately using
+[GitHub's vulnerability reporting form](https://github.com/daenomo/dot_files/security/advisories/new).
+Do not report unpatched vulnerabilities in public issues.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Include the affected file or setting, steps to reproduce the issue, and its
+potential impact. I aim to acknowledge reports within 7 days and provide
+updates as the investigation progresses. If a report is not reproducible or is
+not accepted as a vulnerability, I will explain why.
